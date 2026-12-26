@@ -1,198 +1,45 @@
-# 👋 Hi there, I'm Dilshan!
+# Dilshan Jayatissa
 
-<div align="center">
+**Full-Stack Software Engineer** · TypeScript, Next.js, Node.js / NestJS, Cloud & AI Systems
 
-![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=435&lines=Full-Stack+Developer;React+%26+React-Native+Enthusiast;AWS+Cloud;DevOps+Enthusiast;Always+Learning+New+Tech;Open+Source+Contributor)
+Computer Science graduate based in Sri Lanka (open to remote and international roles) with 5+ years of experience shipping 40+ production web applications, backend APIs, and AI-powered platforms. Focused on clean architecture, Core Web Vitals performance, and end-to-end delivery from interactive UIs to cloud infrastructure.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dilshan-jayatissa-21ba05311)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:dilshanjayatissa@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?logo=firefox&logoColor=#FF7139)](https://dilshanj.online/)
-[![Profile Views](https://komarev.com/ghpvc/?username=Dilshanx&color=brightgreen)](https://github.com/Dilshanx)
-
-</div>
-
-## 🚀 About Me
-
-```typescript
-const dilshanJayatissa = {
-    name: "Dilshan Jayatissa",
-    role: "Full-Stack Developer & Cloud Enthusiast",
-    location: "🇱🇰 Sri Lanka",
-    passions: ["Web Development", "Mobile Apps", "Cloud Architecture", "DevOps", "Clean Code", "Innovation"],
-    currentFocus: "Building scalable cloud-native applications with React & AWS",
-    learning: ["Advanced React Patterns", "AWS Cloud Practitioner", "Kubernetes", "Infrastructure as Code"],
-    collaboration: "Open to exciting projects and open-source contributions",
-    funFact: "I turn coffee into code and deploy it to the cloud ☕ → 💻 → ☁️",
-    motto: "Code with passion, debug with patience, deploy with confidence"
-};
-```
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-### 🎨 Frontend Development
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
-### 📱 Mobile Development
-![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
-
-### ⚙️ Backend & Database
-![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![Nest.js](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
-
-### ☁️ Cloud & DevOps
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Ansible](https://img.shields.io/badge/ansible-%231A1918.svg?style=for-the-badge&logo=ansible&logoColor=white)
-![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white)
-
-### 🔧 Tools & Technologies
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![VS Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-
-### 🌐 Other Languages
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-
-</div>
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Dilshanx&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true&show_icons=true" alt="GitHub Stats" />
-
-</div>
-
-## 🏆 Achievements
-
-<div align="center">
-
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Dilshanx&theme=tokyonight&no-frame=false&no-bg=false&margin-w=4&row=2&column=4)
-
-</div>
-
-## 📈 Contribution Graph
-
-<div align="center">
-
-[![Dilshan's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Dilshanx&theme=tokyo-night&hide_border=true)](https://github.com/Dilshanx)
-
-</div>
-
-## 🌟 Featured Projects
-
-<div align="center">
-
-<a href="https://github.com/Dilshanx?tab=repositories">
-  <img src="https://img.shields.io/badge/View_All_Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="View All Projects"/>
-</a>
-
-**🚀 Check out my repositories to see what I'm building!**
-
-</div>
-
-## 🎯 Current Focus
-
-- 🔭 **Currently Working:** Building scalable cloud-native applications with AWS and modern frameworks
-- 🌱 **Learning:** AWS , Kubernetes orchestration, and advanced DevOps practices
-- 👯 **Collaborating:** Always open to exciting open-source projects and cloud infrastructure initiatives
-- 💬 **Ask me about:** React, Node.js, AWS, Docker, Prisma, full-stack/development
-
-## 💼 What I Do
-
-```javascript
-class CloudDeveloper {
-  constructor() {
-    this.name = 'Dilshan Jayatissa';
-    this.skills = ['Frontend', 'Backend', 'Mobile', 'Cloud Architecture', 'DevOps'];
-    this.cloudPlatforms = ['AWS EC2', 'S3', 'Lambda', 'RDS', 'CloudFormation'];
-    this.devOpsTools = ['Docker', 'Ansible', 'Terraform', 'GitHub Actions'];
-    this.databases = ['MongoDB', 'PostgreSQL', 'Prisma ORM'];
-    this.currentlyLearning = ['Kubernetes', 'AWS EKS', 'Microservices Architecture'];
-  }
-
-  getCurrentProjects() {
-    return [
-      'Building containerized React applications with Docker',
-      'Implementing Infrastructure as Code with Ansible & Terraform',
-      'Developing serverless APIs with AWS Lambda',
-      'Creating type-safe backends with Prisma ORM',
-      'Automating deployment pipelines'
-    ];
-  }
-
-  getCloudExpertise() {
-    return {
-      compute: ['EC2', 'Lambda', 'ECS'],
-      storage: ['S3', 'EBS', 'EFS'],
-      database: ['RDS', 'DynamoDB', 'DocumentDB'],
-      networking: ['VPC', 'CloudFront', 'Route53'],
-      deployment: ['CloudFormation', 'Elastic Beanstalk'],
-      monitoring: ['CloudWatch', 'X-Ray']
-    };
-  }
-
-  getFutureGoals() {
-    return [
-      'Achieve AWS Solutions Architect certification',
-      'Master Kubernetes and container orchestration',
-      'Build enterprise-grade microservices',
-      'Contribute to cloud-native open-source projects',
-      'Share DevOps knowledge through technical writing'
-    ];
-  }
-}
-
-const dilshan = new CloudDeveloper();
-console.log(dilshan.getCurrentProjects());
-console.log(dilshan.getCloudExpertise());
-```
-
-## 🌐 Connect & Collaborate
-
-<div align="center">
-
-I'm always excited to connect with fellow developers, discuss cloud architecture, and explore collaboration opportunities. Whether you want to work on a cloud project, share DevOps knowledge, or discuss the latest in containerization, feel free to reach out!
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dilshan-jayatissa-21ba05311)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dilshanjayatissa@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-FF7139?style=for-the-badge&logo=firefox&logoColor=white)](https://dilshanj.online/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Dilshanx)
-
-### 💡 Open to:
-- 🚀 Cloud infrastructure projects
-- 🐳 DevOps & containerization consulting
-- 🤝 Open source collaborations  
-- 💼 Full-time opportunities
-- 🎯 Innovative cloud-native startup ideas
-- 📚 Knowledge sharing
-
-</div>
+[Portfolio](https://dilshanj.online) · [Selected Work](https://dilshanj.online/work) · [LinkedIn](https://www.linkedin.com/in/dilshan-jayatissa-21ba05311/) · [X](https://x.com/Dilshan24) · [hello@dilshanj.online](mailto:hello@dilshanj.online)
 
 ---
 
-<div align="center">
+### Selected Production Work
 
-*"The cloud is not just a technology shift, it's a mindset shift."* - Werner Vogels
+| Project | What It Does | Stack & Links |
+| :--- | :--- | :--- |
+| **Quin AI** | Unified creative AI platform and developer API chaining 70+ models for image, video, and audio generation with layered editing and upscaling. | `Next.js` · `TypeScript` · `Multi-Model AI` — [Live](https://quin-ai-psi.vercel.app/) |
+| **WedPlanr** | Multi-vendor marketplace with real-time booking and chat, paired with a multi-tenant SaaS operations and analytics admin panel. | `Next.js` · `NestJS` · `PostgreSQL` — [App](https://www.wedplanr.com/) · [Admin](https://admin.wedplanr.com/) |
+| **TextLens AI** | AI-powered SEO and content workspace with structured writing tools and analytics. | `Next.js` · `TypeScript` · `LLMs` — [Live](https://text-sense.vercel.app/) |
+| **ProStore** | Full-stack e-commerce platform built with serverless PostgreSQL, type-safe ORM workflows, and a modern storefront UI. | `Next.js` · `Prisma` · `Neon` · `shadcn/ui` — [Live](https://prostore-ashy-iota.vercel.app) · [Code](https://github.com/Dilshanx/prostore) |
+| **3D Creator** | Interactive browser-based 3D environment configurator for real-time scene customization. | `Next.js` · `WebGL / Three.js` · `shadcn/ui` — [Live](https://3-d-creator.vercel.app/) · [Code](https://github.com/Dilshanx/3D-Creator) |
+| **LYNCORE** | Digital agency web platform combining interactive motion, brand storytelling, and high-performance frontend craft. | `Next.js` · `Motion` · `Tailwind CSS` — [Live](https://www.lyncore.dev/) |
 
-**Thanks for visiting! Let's build something amazing in the cloud together! 🚀☁️**
+More case studies and live demos at [dilshanj.online/work](https://dilshanj.online/work).
 
-⭐️ From [Dilshan Jayatissa](https://github.com/Dilshanx) with ❤️
+---
 
-![Wave](https://raw.githubusercontent.com/mayhemantt/mayhemantt/Update/svg/Bottom.svg)
+### Core Stack
 
-</div>
+- **Languages:** TypeScript, JavaScript, SQL, Dart, Java
+- **Frontend & 3D:** React 19, Next.js 16 (App Router / RSC), Tailwind CSS, shadcn/ui, Motion, Three.js / WebGL2
+- **Backend & Data:** Node.js, NestJS, Express, PostgreSQL (Neon), Prisma, Drizzle ORM, MongoDB, Redis, Firebase
+- **AI & LLM Systems:** OpenAI / Gemini APIs, Multi-Model Routing, AI Agents, RAG & Vector Databases, Structured Outputs
+- **Cloud, Mobile & DevOps:** AWS (EC2, S3, Lambda, RDS, CloudFront), Docker, Terraform, Ansible, Vercel, GitHub Actions, React Native, Flutter
+
+---
+
+### Engineering Focus
+
+- **Full-Stack Architecture:** Designing maintainable, type-safe web systems with clean API contracts, RBAC, and multi-tenant data modeling.
+- **Applied AI in Production:** Building reliable LLM features—multi-model routing, tool calling, structured outputs, and RAG pipelines—that solve real product problems.
+- **Performance & Cloud Delivery:** Shipping fast, responsive interfaces backed by containerized AWS infrastructure, automated CI/CD, and modern edge deployments.
+
+---
+
+Open to **Full-Stack Software Engineer**, **Frontend / Product Engineer**, and **AI Application Engineer** opportunities.  
+Reach out at [hello@dilshanj.online](mailto:hello@dilshanj.online) or connect on [LinkedIn](https://www.linkedin.com/in/dilshan-jayatissa-21ba05311/).
