@@ -62,6 +62,6 @@ Building fault-tolerant multi-tenant SaaS platforms, high-throughput APIs, and p
 Open to **Senior Full-Stack Engineer**, **Backend / Systems Engineer**, and **AI Application Engineer** roles.
 
 - [Portfolio](https://dilshanj.online)
-- [LinkedIn](https://www.linkedin.com/in/dilshan-jayatissa-21ba05311/)
+- [LinkedIn](https://www.linkedin.com/in/dilshan-jayatissa)
 - [X](https://x.com/Dilshan24)
 - [hello@dilshanj.online](mailto:hello@dilshanj.online)
