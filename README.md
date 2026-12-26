@@ -4,7 +4,16 @@
 
 Computer Science graduate based in Sri Lanka (open to remote and international roles) with 5+ years of experience shipping 40+ production web applications, backend APIs, and AI-powered platforms. Focused on clean architecture, Core Web Vitals performance, and end-to-end delivery from interactive UIs to cloud infrastructure.
 
-[Portfolio](https://dilshanj.online) · [Selected Work](https://dilshanj.online/work) · [LinkedIn](https://www.linkedin.com/in/dilshan-jayatissa-21ba05311/) · [X](https://x.com/Dilshan24) · [hello@dilshanj.online](mailto:hello@dilshanj.online)
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts&theme=light" /><img alt="TypeScript" src="https://skillicons.dev/icons?i=ts&theme=light" height="44" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nextjs&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nextjs&theme=light" /><img alt="Next.js" src="https://skillicons.dev/icons?i=nextjs&theme=light" height="44" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react&theme=light" /><img alt="React" src="https://skillicons.dev/icons?i=react&theme=light" height="44" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nestjs&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nestjs&theme=light" /><img alt="NestJS" src="https://skillicons.dev/icons?i=nestjs&theme=light" height="44" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=prisma&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=prisma&theme=light" /><img alt="Prisma" src="https://skillicons.dev/icons?i=prisma&theme=light" height="44" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres&theme=light" /><img alt="PostgreSQL" src="https://skillicons.dev/icons?i=postgres&theme=light" height="44" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=aws&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=aws&theme=light" /><img alt="AWS" src="https://skillicons.dev/icons?i=aws&theme=light" height="44" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker&theme=dark" /><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker&theme=light" /><img alt="Docker" src="https://skillicons.dev/icons?i=docker&theme=light" height="44" /></picture>
+</p>
 
 ---
 
@@ -42,5 +51,11 @@ Computer Science graduate based in Sri Lanka (open to remote and international r
 
 ---
 
-Open to **Full-Stack Software Engineer**, **Frontend / Product Engineer**, and **AI Application Engineer** opportunities.  
-Reach out at [hello@dilshanj.online](mailto:hello@dilshanj.online) or connect on [LinkedIn](https://www.linkedin.com/in/dilshan-jayatissa-21ba05311/).
+### Get in touch
+
+Open to **Full-Stack Software Engineer**, **Frontend / Product Engineer**, and **AI Application Engineer** roles.
+
+- [Portfolio](https://dilshanj.online)
+- [LinkedIn](https://www.linkedin.com/in/dilshan-jayatissa-21ba05311/)
+- [X](https://x.com/Dilshan24)
+- [hello@dilshanj.online](mailto:hello@dilshanj.online)
